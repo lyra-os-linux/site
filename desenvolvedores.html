@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR" data-title="Lyra OS para desenvolvedores">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Zed, fish, Git e nvm já instalados, mais de 120 ferramentas no Vega e Oracle, SQL Server e COBOL sem complicação, sobre o openSUSE Leap.">
+    <link rel="canonical" href="https://lyraos.com.br/desenvolvedores.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lyraos.com.br/desenvolvedores.html">
+    <meta property="og:title" content="Lyra OS para desenvolvedores">
+    <meta property="og:description" content="Zed, fish, Git e nvm já instalados, mais de 120 ferramentas no Vega e Oracle, SQL Server e COBOL sem complicação, sobre o openSUSE Leap.">
+    <meta property="og:image" content="https://lyraos.com.br/assets/euri/euri-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Euri, a raposa roxa mascote do Lyra OS, ao lado do texto Oi, eu sou a Euri.">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Lyra OS para desenvolvedores</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body id="topo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Lyra OS, início">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path class="mark-outer" d="M10 11v17.4c0 7 5.7 12.6 12.7 12.6S35.4 35.4 35.4 28.4V11" />
+            <path class="mark-base" d="M7.5 31.4c3.6 5.5 8.8 8.4 15.2 8.4 6.4 0 11.7-2.9 15.3-8.4" />
+            <path class="mark-string" d="M16 12v16M23 12v16M30 12v16" />
+            <path class="mark-star" d="m38 5 .9 2.8L42 8.7l-3.1.9L38 12.5l-.9-2.9-3.1-.9L37.1 7z" />
+          </svg>
+          <span class="brand-copy"><strong>Lyra <em>OS</em></strong><small>Harmonia · Performance · Liberdade</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Abrir menu</span>
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="index.html#experiencia">Recursos</a>
+          <a href="index.html#ecossistema">Vega</a>
+          <a href="index.html#aplicativos">Aplicativos</a>
+          <a href="desenvolvedores.html" aria-current="page">Desenvolvedores</a>
+          <a href="docs/index.html">Documentação</a>
+          <a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions" target="_blank" rel="noreferrer">Fórum</a>
+          <a href="index.html#download" class="nav-cta">Download <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero dev-hero" aria-labelledby="hero-title">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="eyebrow reveal">Lyra OS para desenvolvedores</p>
+          <h1 id="hero-title" class="reveal">Do pendrive ao <span class="gradient-text">primeiro commit.</span></h1>
+          <p class="hero-lede reveal">Editor, terminal, Git e nvm já vêm instalados. O resto está a um clique no Vega, sobre uma base estável que você consegue desfazer.</p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="index.html#download">Baixar o Lyra OS <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#guias">Ver os guias <span aria-hidden="true">↓</span></a>
+          </div>
+          <figure class="dev-terminal reveal">
+            <pre tabindex="0"><code><span class="dev-prompt" aria-hidden="true">❯ </span>git clone https://github.com/voce/projeto.git
+<span class="dev-prompt" aria-hidden="true">❯ </span>cd projeto
+<span class="dev-prompt" aria-hidden="true">❯ </span>nvm install lts
+<span class="dev-prompt" aria-hidden="true">❯ </span>npm install
+<span class="dev-prompt" aria-hidden="true">❯ </span>zed .</code></pre>
+            <figcaption>Um projeto Node.js, sem instalar nenhum pacote do sistema antes</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="section" id="instalado" aria-labelledby="installed-title">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Já vem instalado</p>
+            <h2 id="installed-title">Ligou, programou.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h14L5 19h14"/></svg></span><h3>Zed</h3><p>Editor de código rápido, pronto para abrir o seu projeto.</p></article>
+            <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 8 4 4-4 4M11 16h8"/></svg></span><h3>Terminal com fish</h3><p>Sugestões enquanto você digita, prompt com o estado do Git e plugins já configurados.</p></article>
+            <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="9" r="2.2"/><path d="M6 8.2v7.6M18 11.2c0 3-6 2.3-10.4 5.2"/></svg></span><h3>Git e nvm</h3><p>Clone o repositório e escolha a versão do Node.js de cada projeto.</p></article>
+            <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><h3>Sulafat</h3><p>Cliente SSH que usa o seu ~/.ssh/config, com terminal completo.</p></article>
+            <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>Beam</h3><p>Acesso remoto a computadores Windows por RDP, com senhas guardadas no chaveiro.</p></article>
+            <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4.5h4.5M12 8v4.5l3 1.8"/></svg></span><h3>Volta no tempo</h3><p>Um pacote quebrou o sistema? Volte a um snapshot anterior pelo menu do GRUB.</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="section section-tint" id="catalogo" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Vega · Desenvolvedores</p>
+            <h2 id="catalog-title">Mais de 120 ferramentas, sem caçar repositório.</h2>
+            <p>O Vega instala cada uma pela origem certa: openSUSE, Flathub, npm ou o repositório do fabricante. Estas são algumas.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature dev-group"><h3>Linguagens</h3><ul class="dev-chips"><li>Python</li><li>Node.js</li><li>Java</li><li>.NET</li><li>Go</li><li>Rust</li><li>C/C++</li><li>PHP</li><li>Ruby</li><li>Elixir</li><li>Zig</li></ul></article>
+            <article class="feature dev-group"><h3>Editores e IDEs</h3><ul class="dev-chips"><li>Zed</li><li>VS Code</li><li>IntelliJ IDEA</li><li>PyCharm</li><li>WebStorm</li><li>Rider</li><li>Android Studio</li><li>Eclipse</li></ul></article>
+            <article class="feature dev-group"><h3>Contêineres</h3><ul class="dev-chips"><li>Podman</li><li>Docker</li><li>Docker Compose</li><li>Distrobox</li><li>Podman Desktop</li><li>Buildah</li></ul></article>
+            <article class="feature dev-group"><h3>Bancos de dados e APIs</h3><ul class="dev-chips"><li>PostgreSQL</li><li>MariaDB</li><li>Valkey</li><li>SQLite</li><li>DBeaver</li><li>Bruno</li><li>Postman</li><li>Insomnia</li></ul></article>
+            <article class="feature dev-group"><h3>Nuvem e DevOps</h3><ul class="dev-chips"><li>AWS CLI</li><li>Azure CLI</li><li>Google Cloud CLI</li><li>Terraform</li><li>OpenTofu</li><li>Ansible</li><li>Helm</li><li>Trivy</li></ul></article>
+            <article class="feature dev-group"><h3>IA para programar</h3><ul class="dev-chips"><li>Claude Code</li><li>Codex CLI</li><li>Copilot CLI</li><li>Gemini CLI</li><li>opencode</li><li>Cursor</li><li>Ollama</li></ul></article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="corporativo" aria-labelledby="corp-title">
+        <div class="container split dev-corp">
+          <div class="prose reveal">
+            <p class="eyebrow">Sistemas corporativos</p>
+            <h2 id="corp-title">Do COBOL ao Oracle, no seu computador.</h2>
+            <p>Para quem trabalha com banco, governo e ERP, ou quer estudar para chegar lá.</p>
+            <p>Os bancos de dados rodam em contêineres Podman na sua conta, sem root, e só atendem o próprio computador. A senha é gerada na instalação.</p>
+          </div>
+          <dl class="dev-list reveal">
+            <div><dt>Oracle</dt><dd>Oracle AI Database 26ai Free em contêiner, SQL*Plus, SQLcl e SQL Developer.</dd></div>
+            <div><dt>SQL Server</dt><dd>Edição 2022 Developer em contêiner, com a extensão para o VS Code.</dd></div>
+            <div><dt>COBOL</dt><dd>GnuCOBOL com SQL embutido e as extensões Code4z no VS Code.</dd></div>
+            <div><dt>Mainframe</dt><dd>Terminais 3270 e 5250, Zowe e um MVS 3.8j de treinamento no seu computador.</dd></div>
+            <div><dt>Salesforce</dt><dd>CLI oficial e pacote de extensões para Apex e Lightning no VS Code.</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="section section-tint" id="guias" aria-labelledby="guides-title">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Guias</p>
+            <h2 id="guides-title">Comece pela sua linguagem.</h2>
+            <p>Respostas passo a passo no fórum, em português.</p>
+          </div>
+          <ul class="dev-guides reveal">
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/284" target="_blank" rel="noreferrer">Preparar o Lyra OS para programar <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/288" target="_blank" rel="noreferrer">Node.js, nvm e TypeScript <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/287" target="_blank" rel="noreferrer">Python <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/290" target="_blank" rel="noreferrer">Java, Maven e Gradle <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/291" target="_blank" rel="noreferrer">.NET (C#) <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/286" target="_blank" rel="noreferrer">Rust <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/285" target="_blank" rel="noreferrer">C e C++ <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/282" target="_blank" rel="noreferrer">Docker e Podman <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/295" target="_blank" rel="noreferrer">Bancos de dados para desenvolvimento <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/293" target="_blank" rel="noreferrer">Desenvolvimento para Android <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/294" target="_blank" rel="noreferrer">IDEs: qual usar e como instalar <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/296" target="_blank" rel="noreferrer">Outras distribuições com o Distrobox <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" id="bom-saber" aria-labelledby="know-title">
+        <div class="container split dev-corp">
+          <div class="prose reveal">
+            <p class="eyebrow">Bom saber</p>
+            <h2 id="know-title">Antes de trocar de sistema.</h2>
+            <p>Teste pelo pendrive, sem instalar. A instalação usa o disco inteiro.</p>
+            <a class="arrow-link" href="index.html#requisitos">Ver os requisitos <span aria-hidden="true">→</span></a>
+          </div>
+          <dl class="dev-list reveal">
+            <div><dt>Atualize primeiro</dt><dd>O catálogo cresceu depois da ISO 16.1. Atualize o sistema antes de abrir a aba Desenvolvedores.</dd></div>
+            <div><dt>Snapshot não é backup</dt><dd>Os snapshots cobrem o sistema, não a sua pasta pessoal. Para os projetos, use Git e backup.</dd></div>
+            <div><dt>Kubernetes local</dt><dd>kubectl, k9s, kind e minikube não estão nos repositórios do Leap 16.1: instale pelo método de cada projeto.</dd></div>
+            <div><dt>NVIDIA</dt><dd>O driver não vem na ISO. A instalação é manual e está explicada no fórum.</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container cta-inner reveal">
+          <img class="cta-euri" src="assets/euri/euri-mini.webp" width="220" height="206" loading="lazy" decoding="async" alt="">
+          <h2 id="cta-title">Falta algo para o seu trabalho?</h2>
+          <p>Conte no fórum qual ferramenta ou linguagem você usa.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="index.html#download">Baixar o Lyra OS <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="https://github.com/lyra-os-linux/lyraos-desktop/discussions/categories/desenvolvedores" target="_blank" rel="noreferrer">Escrever no fórum <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <a class="brand" href="#topo" aria-label="Voltar ao início">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path class="mark-outer" d="M10 11v17.4c0 7 5.7 12.6 12.7 12.6S35.4 35.4 35.4 28.4V11" /><path class="mark-base" d="M7.5 31.4c3.6 5.5 8.8 8.4 15.2 8.4 6.4 0 11.7-2.9 15.3-8.4" /><path class="mark-string" d="M16 12v16M23 12v16M30 12v16" /><path class="mark-star" d="m38 5 .9 2.8L42 8.7l-3.1.9L38 12.5l-.9-2.9-3.1-.9L37.1 7z" /></svg>
+          <span class="brand-copy"><strong>Lyra <em>OS</em></strong><small>Harmonia · Performance · Liberdade</small></span>
+        </a>
+        <p>Projeto pessoal independente de Rodrigo Brito.<br>Feito com curiosidade, cuidado e software livre.</p>
+        <a class="oin-badge" href="https://openinventionnetwork.com/community-directory-alphabetical/" target="_blank" rel="noreferrer" title="Ver o Lyra OS na lista de membros da Open Invention Network">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4.5 5.4v5.9c0 4.6 3.1 8.6 7.5 10.2 4.4-1.6 7.5-5.6 7.5-10.2V5.4z"/><path d="m8.6 12.1 2.3 2.3 4.6-4.8"/></svg>
+          <span><small>Membro da comunidade</small><strong>Open Invention Network</strong></span>
+        </a>
+        <div class="footer-links"><a href="desenvolvedores.html">Desenvolvedores</a><a href="docs/index.html">Documentação <span aria-hidden="true">↗</span></a><a href="https://github.com/lyra-os-linux/lyraos-desktop/discussions" target="_blank" rel="noreferrer">Fórum <span aria-hidden="true">↗</span></a><a href="https://github.com/lyra-os-linux" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="obrigado-opensuse.html">Obrigado, openSUSE</a><a href="#topo">Voltar ao topo <span aria-hidden="true">↑</span></a></div>
+      </div>
+      <div class="container footer-bottom"><span>© 2026 Rodrigo Brito</span><span>Lyra OS 16 — Odisseia</span></div>
+    </footer>
+  </body>
+</html>

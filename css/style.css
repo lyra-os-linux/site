@@ -294,3 +294,26 @@ a.feature { color: inherit; display: block; }
 @keyframes launch-pulse { 50% { opacity: .35; } }
 @keyframes celebration-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes celebration-pop { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: scale(1); } }
+
+/* Desenvolvedores */
+.site-nav a[aria-current="page"] { color: var(--text); font-weight: 650; }
+.dev-hero { padding-bottom: 20px; }
+.dev-terminal { margin: 56px 0 0; max-width: 680px; width: 100%; }
+.dev-terminal pre { background: #171a22; border-radius: var(--radius); box-shadow: var(--shadow); color: #eceef6; font: 500 .92rem/2 ui-monospace, "JetBrains Mono", "Cascadia Code", Menlo, Consolas, monospace; margin: 0; overflow-x: auto; padding: 26px 30px; text-align: left; }
+.dev-prompt { color: #a9b4ff; user-select: none; }
+.dev-terminal figcaption { color: var(--text-muted); font-size: .8rem; margin-top: 16px; }
+.dev-group h3 { margin-bottom: 18px; }
+.dev-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.dev-chips li { background: var(--bg-tint); border: 1px solid var(--line); border-radius: 999px; color: var(--text-soft); font-size: .82rem; padding: 5px 13px; }
+.dev-corp { align-items: start; }
+.dev-list { margin: 0; }
+.dev-list > div { border-top: 1px solid var(--line-strong); padding: 20px 0; }
+.dev-list > div:last-child { border-bottom: 1px solid var(--line-strong); }
+.dev-list dt { font-weight: 650; }
+.dev-list dd { color: var(--text-soft); font-size: .94rem; margin: 4px 0 0; }
+.dev-guides { column-gap: 40px; display: grid; grid-template-columns: repeat(2, 1fr); list-style: none; margin: 0 auto; max-width: 900px; padding: 0; }
+.dev-guides a { border-bottom: 1px solid var(--line-strong); display: flex; font-weight: 550; gap: 12px; justify-content: space-between; padding: 16px 4px; transition: color .2s; }
+.dev-guides a:hover, .dev-guides a span { color: var(--blue); }
+@media (max-width: 700px) { .dev-guides { grid-template-columns: 1fr; } .dev-terminal pre { font-size: .8rem; padding: 20px; } }
+/* No celular, .container zerava o recuo vertical e a Euri cobria o título da chamada final. */
+@media (max-width: 520px) { .cta-band .cta-inner { padding: 64px 20px; } }
